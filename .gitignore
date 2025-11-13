@@ -24,6 +24,7 @@ __pycache__/
 venv/
 env/
 .venv/
+scripts/test_env.py
 
 # ============================================
 # Data Files
@@ -40,9 +41,11 @@ env/
 Thumbs.db
 *.swp
 *.log
+*.code-workspace
+
 
 # ============================================
 # Pending Sections
 # ============================================
 docs/complete-lab-instructions.md
-*.code-workspace
+*.bash

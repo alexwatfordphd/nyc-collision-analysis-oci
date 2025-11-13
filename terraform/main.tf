@@ -20,7 +20,7 @@ provider "oci" {
 }
 
 # Create the Autonomous Database
-resource "oci_database_autonomous_database" "collision_db" {
+resource "oci_database_autonomous_database" "COLLISIONDB" {
   # Required: Where to create it
   compartment_id = var.compartment_id
   
