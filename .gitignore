@@ -45,4 +45,4 @@ Thumbs.db
 # Pending Sections
 # ============================================
 docs/complete-lab-instructions.md
-
+*.code-workspace
