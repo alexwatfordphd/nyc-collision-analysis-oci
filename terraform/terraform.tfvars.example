@@ -1,0 +1,46 @@
+# ============================================
+# OCI Provider Configuration
+# ============================================
+# Copy this file to terraform.tfvars and fill in your actual values
+# DO NOT commit terraform.tfvars to Git (it contains secrets!)
+
+# Your OCI region (check your console URL)
+region = "us-ashburn-1"
+
+# Your tenancy OCID (Profile Icon → Tenancy)
+tenancy_ocid = "ocid1.tenancy.oc1..aaaaaaaxxxxxx"
+
+# Your user OCID (Profile Icon → User Settings)
+user_ocid = "ocid1.user.oc1..aaaaaaaxxxxxx"
+
+# API key fingerprint (User Settings → API Keys)
+fingerprint = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+
+# Path to your private key file
+private_key_path = "~/.oci/oci_api_key.pem"
+
+# Compartment OCID (Identity → Compartments, or use tenancy OCID for root)
+compartment_id = "ocid1.compartment.oc1..aaaaaaaxxxxxx"
+
+# ============================================
+# Database Configuration
+# ============================================
+
+# Admin password for database
+# Requirements:
+# - 12-30 characters
+# - At least 1 uppercase letter
+# - At least 1 lowercase letter
+# - At least 1 number
+# - At least 1 special character
+# - Cannot contain "ADMIN"
+admin_password = "YourSecure123!Password"
+
+# Database name (internal name, alphanumeric only, max 14 chars)
+db_name = "COLLISIONDB"
+
+# Display name (what appears in OCI Console)
+display_name = "NYC Collisions Database"
+```
+
+---
